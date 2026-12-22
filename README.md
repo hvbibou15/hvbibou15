@@ -3,7 +3,7 @@
 
 **UQAM • Montréal, Canada • C • Linux • Git**
 
-[LinkedIn](https://www.linkedin.com/in/amadou-abibou-ndome-a74062436/) · [GitHub](https://github.com/hvbibou15)
+[LinkedIn](https://www.linkedin.com/in/amadou-abibou-ndome-a74062436/) · [Portfolio interactif / Portfolio website](https://hvbibou15.github.io/hvbibou15/)
 
 </div>
 
