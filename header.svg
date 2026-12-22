@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Amadou Abibou Ndome</title>
+  <desc id="desc">Computer Systems and Electronics Student, Montréal, Canada</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b25"/><stop offset="1" stop-color="#090f17"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#243441" stroke-width="0.6"/></pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#29f0c3"/><stop offset="1" stop-color="#15a9b8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="19" fill="url(#grid)" opacity="0.4" stroke="#314453" stroke-width="2"/>
+  <g fill="none" stroke="#1b706e" stroke-width="2" opacity="0.9">
+    <path d="M816 0v44h60l44 44h152l84 84h44"/><path d="M920 0v37l34 34h138l38-38V0"/><path d="M1200 214h-90l-40 40H986l-46 46"/><path d="M1050 300v-22h88l36-36h26"/>
+    <circle cx="876" cy="44" r="5" fill="#30dfc4" stroke="none"/><circle cx="1070" cy="254" r="5" fill="#30dfc4" stroke="none"/><circle cx="1092" cy="71" r="5" fill="#30dfc4" stroke="none"/>
+  </g>
+  <rect x="62" y="55" width="8" height="190" rx="4" fill="url(#accent)"/>
+  <text x="96" y="76" fill="#41dec1" font-family="ui-monospace,monospace" font-size="17" font-weight="700" letter-spacing="3">HVBIBOU15 / PORTFOLIO</text>
+  <text x="92" y="140" fill="#f1f5f9" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="53" letter-spacing="-1.5">AMADOU ABIBOU NDOME</text>
+  <text x="95" y="180" fill="#b7c8d5" font-family="Arial,Helvetica,sans-serif" font-size="23">Computer Systems &amp; Electronics Student</text>
+  <text x="95" y="225" fill="#d3e0e8" font-family="ui-monospace,monospace" font-size="17">UQAM  /  MONTRÉAL  /  CANADA</text>
+  <g transform="translate(1002 92)"><rect width="136" height="120" rx="20" fill="#0f2028" stroke="#29dfc1" stroke-width="2"/><path d="M49 40L29 60l20 20m38-40 20 20-20 20M76 30L60 90" fill="none" stroke="#29dfc1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
