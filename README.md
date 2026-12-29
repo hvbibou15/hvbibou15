@@ -1,60 +1,69 @@
 <div align="center">
-<img src="./header.svg" alt="Amadou Abibou Ndome — Computer Systems & Electronics Student" width="100%" />
+  <img src="./header.svg" alt="Amadou Abibou Ndome — Computer Systems & Electronics Student" width="100%" />
 
-**UQAM • Montréal, Canada • C • Linux • Git**
+  **UQAM • Montréal, Canada • C • Linux • Git**
 
-[LinkedIn](https://www.linkedin.com/in/amadou-abibou-ndome-a74062436/) · [Portfolio interactif / Portfolio website](https://hvbibou15.github.io/hvbibou15/)
-
+  [Portfolio technique](https://hvbibou15.github.io/hvbibou15/) · [LinkedIn](https://www.linkedin.com/in/amadou-abibou-ndome-a74062436/)
 </div>
 
-## 👋 À propos / About
+## À propos / About
 
-Je suis étudiant au baccalauréat en systèmes informatiques et électroniques à l’Université du Québec à Montréal. J’explore la programmation bas niveau, Linux et la manière dont le logiciel et le matériel interagissent. Je construis mes compétences un projet à la fois, avec une attention particulière aux tests et à la documentation.
+Étudiant au baccalauréat en systèmes informatiques et électroniques à l'UQAM, je m'intéresse au lien entre logiciel et matériel : programmation en C, systèmes Linux et, progressivement, systèmes embarqués. J'aime comprendre un problème, construire une solution, la tester et expliquer mes choix techniques.
 
-*Computer Systems and Electronics student at UQAM, Montréal. Interested in low-level programming, Linux, and hardware–software integration.*
+Je recherche une première expérience technique à temps partiel à Montréal, notamment en soutien informatique, électronique ou développement junior.
 
-## 📂 Projets sélectionnés / Selected work
+*Computer Systems and Electronics student at UQAM, interested in C programming, Linux and embedded systems. Open to part-time technical opportunities in Montréal.*
 
-### 01 — Sensorlog · C et traitement de mesures
+## Projets sélectionnés / Selected work
 
-**Projet universitaire • INF1135 • Automne 2026**
+### 01 — VOLT · Assistant de concentration en C
+
+**Projet personnel · Prototype logiciel en cours**
+
+VOLT est le point de départ d'un assistant de bureau que je souhaite rendre physique à terme. Son prototype en ligne de commande permet de saisir et de confirmer une tâche, de lancer un minuteur Pomodoro et de simuler l'évolution d'une lampe interactive.
+
+- **Réalisé :** interface interactive, gestion des tâches, cycle Pomodoro, compilation avec Makefile et tests du prototype.
+- **En cours :** structurer le projet en modules réutilisables et mieux documenter son fonctionnement.
+- **À venir :** expérimenter avec un microcontrôleur, des capteurs et un affichage. Le matériel n'est pas encore construit.
+
+**Outils :** C · GCC · Make · Git · Linux
+
+### 02 — Sensorlog · C et traitement de mesures
+
+**Étude de cas universitaire · INF1135 · Automne 2026**
 
 Application en ligne de commande pour organiser des mesures de capteurs, valider les entrées et calculer des statistiques.
 
-| Pratique technique | Vérification |
+| Réalisé | Vérifié |
 | :--- | :--- |
 | Architecture modulaire, compilation séparée, mémoire dynamique | Compilation, tests automatisés, pipeline GitLab et Valgrind |
 
 **Outils :** C · GCC · Makefile · GitLab · Valgrind
 
-### 02 — Déploiement conteneurisé · Linux et Docker
+### 03 — Déploiement conteneurisé · Linux et IA locale
 
-**Projet universitaire • INF1070 • Automne 2026**
+**Étude de cas universitaire · INF1070 · Automne 2026**
 
-Environnement Moodle relié à MySQL et à un service d’intelligence artificielle local (Ollama), avec configurations persistantes et scripts d'installation.
+Environnement Moodle relié à une base de données MySQL et à un service Ollama, avec configurations persistantes et scripts d'installation.
 
-| Pratique technique | Vérification |
+| Réalisé | Vérifié |
 | :--- | :--- |
-| Réseau de conteneurs, Bash, Dockerfile, services et persistance | Intégration Moodle–Ollama observée, syntaxe de cinq scripts Bash vérifiée |
+| Réseau de conteneurs, Bash, Dockerfile, services et persistance | Intégration Moodle–Ollama observée; syntaxe de cinq scripts Bash vérifiée |
 
-**Outils :** Linux · Docker · Bash · MySQL · Apache/PHP · Ollama
+**Outils :** Linux · Podman · Dockerfile · Bash · MySQL · Apache/PHP · Ollama
 
 *Le redéploiement intégral sur une installation vierge n'a pas été vérifié.*
 
-> Ces deux études de cas présentent un travail universitaire réalisé avec accompagnement, dont l’aide de l’IA pour certains passages. Les énoncés, solutions, dépôts et captures privés ne sont pas publiés.
+> Ces deux études de cas présentent un travail universitaire réalisé avec accompagnement, dont l'aide de l'IA pour certains passages. Les énoncés, solutions, dépôts et captures privés ne sont pas publiés.
 
-## 🛠️ Boîte à outils / Toolbox
+## Boîte à outils / Toolbox
 
-| Pratiqué dans mes cours et projets | En cours d’apprentissage ou d’exploration |
+| Déjà pratiqué | En cours d'apprentissage |
 | :--- | :--- |
-| C, Linux, Bash, Git, GitLab, Makefile, Valgrind, Docker | Électronique numérique, microcontrôleurs, systèmes embarqués, bases de données |
-
-## 🎯 Direction
-
-Développer des projets personnels fiables, reproductibles et accompagnés de démonstrations; apprendre à mieux comprendre les systèmes et à expliquer clairement mes choix techniques.
+| C, Linux, Bash, Git, GitLab, Makefile, Valgrind | Électronique numérique, microcontrôleurs, systèmes embarqués |
+| Conteneurs, configurations et scripts, bases de données dans un projet | Conception de prototypes matériels, bases de données approfondies |
 
 ---
-
 <div align="center">
   <strong>Learn. Build. Test. Repeat.</strong><br>
   <sub>Portfolio en construction · Montréal, QC</sub>
