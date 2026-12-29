@@ -14,6 +14,16 @@ Je recherche une première expérience technique à temps partiel à Montréal, 
 
 *Computer Systems and Electronics student at UQAM, interested in C programming, Linux and embedded systems. Open to part-time technical opportunities in Montréal.*
 
+## Project highlights (English)
+
+- **VOLT — personal project:** a working command-line focus-assistant prototype in C, combining task entry, a Pomodoro timer and a simulated interactive lamp. Hardware integration is a future goal, not a completed build.
+- **Sensorlog — academic case study:** a C application for organizing sensor measurements and calculating statistics, with modular design, input validation, builds, automated tests and memory diagnostics using Valgrind.
+- **Containerized deployment — academic case study:** a Linux environment connecting Moodle, MySQL and Ollama with persistent configuration. Integration was observed and five Bash scripts were syntax-checked; a complete fresh-machine deployment has not been verified.
+
+The academic projects were completed with guidance, including assistance from AI on some parts. Course solutions and private repositories are not published.
+
+[Browse the visual portfolio (FR / EN)](https://hvbibou15.github.io/hvbibou15/#projects) for project details and my current learning goals.
+
 ## Projets sélectionnés / Selected work
 
 ### 01 — VOLT · Assistant de concentration en C
