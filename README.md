@@ -3,7 +3,7 @@
 
   **UQAM • Montréal, Canada • C • Linux • Git**
 
-  [Portfolio technique](https://hvbibou15.github.io/hvbibou15/) · [LinkedIn](https://www.linkedin.com/in/amadou-abibou-ndome-a74062436/)
+  [Portfolio (FR)](https://hvbibou15.github.io/hvbibou15/?lang=fr) · [Portfolio (EN)](https://hvbibou15.github.io/hvbibou15/?lang=en) · [LinkedIn](https://www.linkedin.com/in/amadou-abibou-ndome-a74062436/)
 </div>
 
 ## À propos / About
@@ -16,13 +16,13 @@ Je recherche une première expérience technique à temps partiel à Montréal, 
 
 ## Project highlights (English)
 
-- **VOLT — personal project:** a working command-line focus-assistant prototype in C, combining task entry, a Pomodoro timer and a simulated interactive lamp. Hardware integration is a future goal, not a completed build.
-- **Sensorlog — academic case study:** a C application for organizing sensor measurements and calculating statistics, with modular design, input validation, builds, automated tests and memory diagnostics using Valgrind.
-- **Containerized deployment — academic case study:** a Linux environment connecting Moodle, MySQL and Ollama with persistent configuration. Integration was observed and five Bash scripts were syntax-checked; a complete fresh-machine deployment has not been verified.
+- **[VOLT](https://hvbibou15.github.io/hvbibou15/?lang=en#volt) — personal project:** a working command-line focus-assistant prototype in C, combining task entry, a Pomodoro timer and a simulated interactive lamp. Hardware integration is a future goal, not a completed build.
+- **[Sensorlog](https://hvbibou15.github.io/hvbibou15/?lang=en#sensorlog) — academic case study:** a C application for organizing sensor measurements and calculating statistics, with modular design, input validation, builds, automated tests and memory diagnostics using Valgrind.
+- **[Containerized deployment](https://hvbibou15.github.io/hvbibou15/?lang=en#containers) — academic case study:** a Linux environment connecting Moodle, MySQL and Ollama with persistent configuration. Integration was observed and five Bash scripts were syntax-checked; a complete fresh-machine deployment has not been verified.
 
 The academic projects were completed with guidance, including assistance from AI on some parts. Course solutions and private repositories are not published.
 
-[Browse the visual portfolio (FR / EN)](https://hvbibou15.github.io/hvbibou15/#projects) for project details and my current learning goals.
+[Browse the visual portfolio (FR / EN)](https://hvbibou15.github.io/hvbibou15/?lang=en#projects) for project details and my current learning goals.
 
 ## Projets sélectionnés / Selected work
 
@@ -38,6 +38,8 @@ VOLT est le point de départ d'un assistant de bureau que je souhaite rendre phy
 
 **Outils :** C · GCC · Make · Git · Linux
 
+[Voir le prototype dans le portfolio](https://hvbibou15.github.io/hvbibou15/?lang=fr#volt)
+
 ### 02 — Sensorlog · C et traitement de mesures
 
 **Étude de cas universitaire · INF1135 · Automne 2026**
@@ -49,6 +51,8 @@ Application en ligne de commande pour organiser des mesures de capteurs, valider
 | Architecture modulaire, compilation séparée, mémoire dynamique | Compilation, tests automatisés, pipeline GitLab et Valgrind |
 
 **Outils :** C · GCC · Makefile · GitLab · Valgrind
+
+[Voir l’étude de cas](https://hvbibou15.github.io/hvbibou15/?lang=fr#sensorlog)
 
 ### 03 — Déploiement conteneurisé · Linux et IA locale
 
@@ -63,6 +67,8 @@ Environnement Moodle relié à une base de données MySQL et à un service Ollam
 **Outils :** Linux · Podman · Dockerfile · Bash · MySQL · Apache/PHP · Ollama
 
 *Le redéploiement intégral sur une installation vierge n'a pas été vérifié.*
+
+[Voir l’étude de cas](https://hvbibou15.github.io/hvbibou15/?lang=fr#containers)
 
 > Ces deux études de cas présentent un travail universitaire réalisé avec accompagnement, dont l'aide de l'IA pour certains passages. Les énoncés, solutions, dépôts et captures privés ne sont pas publiés.
 
