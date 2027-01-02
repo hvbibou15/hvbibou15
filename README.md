@@ -16,7 +16,7 @@ Je recherche une première expérience technique à temps partiel à Montréal, 
 
 ## Project highlights (English)
 
-- **[VOLT](https://hvbibou15.github.io/hvbibou15/?lang=en#volt) — personal project:** a working command-line focus-assistant prototype in C, combining task entry, a Pomodoro timer and a simulated interactive lamp. Hardware integration is a future goal, not a completed build.
+- **[VOLT](https://hvbibou15.github.io/hvbibou15/?lang=en#volt) — personal project:** a working command-line focus-assistant prototype in C, combining task entry, a Pomodoro timer and a simulated interactive lamp. An AI-assisted iteration was demonstrated locally on Ubuntu with Pomodoro controls, CPU/RAM indicators and integration with a local Ollama/Qwen model; its source remains private. Hardware integration is a future goal, not a completed build.
 - **[Sensorlog](https://hvbibou15.github.io/hvbibou15/?lang=en#sensorlog) — academic case study:** a C application for organizing sensor measurements and calculating statistics, with modular design, input validation, builds, automated tests and memory diagnostics using Valgrind.
 - **[Containerized deployment](https://hvbibou15.github.io/hvbibou15/?lang=en#containers) — academic case study:** a Linux environment connecting Moodle, MySQL and Ollama with persistent configuration. Integration was observed and five Bash scripts were syntax-checked; a complete fresh-machine deployment has not been verified.
 
@@ -33,7 +33,8 @@ The academic projects were completed with guidance, including assistance from AI
 VOLT est le point de départ d'un assistant de bureau que je souhaite rendre physique à terme. Son prototype en ligne de commande permet de saisir et de confirmer une tâche, de lancer un minuteur Pomodoro et de simuler l'évolution d'une lampe interactive.
 
 - **Réalisé :** interface interactive, gestion des tâches, cycle Pomodoro, compilation avec Makefile et tests du prototype.
-- **En cours :** structurer le projet en modules réutilisables et mieux documenter son fonctionnement.
+- **Évolution démontrée en local (décembre 2026) :** une interface Ubuntu avec minuteur, indicateurs CPU/RAM et modèle local Ollama/Qwen, développée par itérations avec l’aide de l’IA. Le code de cette version reste privé.
+- **En cours :** consolider les tests, les fonctions vocales et la documentation; l’autonomie complète n’est pas démontrée.
 - **À venir :** expérimenter avec un microcontrôleur, des capteurs et un affichage. Le matériel n'est pas encore construit.
 
 **Outils :** C · GCC · Make · Git · Linux
