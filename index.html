@@ -18,6 +18,13 @@ html[data-theme="light"]{color-scheme:light;--bg:#f4f8f7;--surface:#fff;--surfac
 /* Better touch targets, deep links and predictable keyboard navigation. */
 .ctrl{min-height:44px;min-width:44px}.nav a{display:flex;align-items:center;min-height:44px}.card:target{border-color:var(--accent)}.skip{position:fixed;top:8px;left:8px;transform:translateY(-150%)}.skip:focus{transform:none}.btn:focus-visible{outline-offset:4px}
 @media(max-width:620px){html{scroll-padding-top:142px}.toprow{gap:6px}.nav{gap:clamp(10px,4vw,24px);flex-wrap:wrap}.nav a{min-height:38px}.ctrl{padding:6px 10px}.brand{min-width:0}.hero h1{overflow-wrap:anywhere}.contact .btn{min-width:0}}
+/* Direction visuelle : portfolio editorial */
+html[data-theme="dark"]{--bg:#0d1423;--surface:#172235;--surface2:#22344d;--ink:#f5f7fb;--muted:#c3d0de;--subtle:#a2b4c9;--line:#334762;--accent:#9acbff;--accent-deep:#223e62;--amber:#ffd08a;--header:#0d1423ed}
+html[data-theme="light"]{--bg:#f4f3ef;--surface:#fffefa;--surface2:#e8eef6;--ink:#142841;--muted:#3e536a;--subtle:#53697d;--line:#c5d2df;--accent:#1451a5;--accent-deep:#dce9fa;--amber:#8c5315;--header:#f4f3efed}
+.hero{padding:64px 0;background:radial-gradient(ellipse at 72% 12%,var(--accent-deep),transparent 55%)}.hero h1{font-size:clamp(2.8rem,5.5vw,5rem);letter-spacing:-.055em}
+.visual{border-radius:12px;box-shadow:0 24px 60px #0003}.card,.metric-row,.contact{border-radius:12px}.btn,.ctrl,.mark{border-radius:7px}
+.card{transition:transform .2s,border-color .2s;box-shadow:0 14px 35px #0002}.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+@media(max-width:620px){.hero{padding:42px 0}.hero h1{font-size:clamp(2.55rem,10vw,3.5rem)}}@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -29,7 +36,7 @@ html[data-theme="light"]{color-scheme:light;--bg:#f4f8f7;--surface:#fff;--surfac
 </div></header>
 <main id="main" tabindex="-1">
 <div class="wrap hero"><div class="hero-grid"><div>
-<span class="eyebrow mono"><i class="dot"></i><span class="fr">ÉTUDIANT · MONTRÉAL, QC</span><span class="en">STUDENT · MONTRÉAL, QC</span></span>
+<span class="eyebrow mono"><i class="dot"></i><span class="fr">RECHERCHE D'EMPLOI · SOUTIEN INFO</span><span class="en">SEEKING AN IT SUPPORT ROLE</span></span>
 <h1><span>Amadou Abibou</span><span class="accent">Ndome.</span></h1>
 <p class="lead fr">J'explore la rencontre entre <strong>le logiciel et le matériel.</strong> Étudiant en systèmes informatiques et électroniques à l'UQAM, je construis mes compétences en C, Linux et ingénierie des systèmes, un projet à la fois.</p>
 <p class="lead en">I explore the intersection of <strong>software and hardware.</strong> As a Computer Systems and Electronics student at UQAM, I'm building my skills in C, Linux and systems engineering, one project at a time.</p>
